@@ -164,3 +164,10 @@ work normally — students just can't *play* those videos on their own accounts
 
 **Where do I change the messages students see?**
 Top of `content.js`: `MENU_MSG` and `PLAY_MSG`.
+
+## 12/18/26
+I found that some students found a workaround this extension. They downloaded the google 
+slides app from the google play webstore. I found that if you go into your google admin
+and under Devices > Chrome > Apps & extensions. You can add google slides an app at block
+it from installing. Also find the Allow/block setting and turn it to "Block all apps, admin
+manages allowlist." 
