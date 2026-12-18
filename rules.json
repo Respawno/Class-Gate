@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "requestDomains": [
+        "youtube.com",
+        "youtu.be",
+        "youtube-nocookie.com",
+        "ytimg.com",
+        "googlevideo.com"
+      ],
+      "initiatorDomains": ["docs.google.com", "drive.google.com"],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "image",
+        "media",
+        "xmlhttprequest",
+        "websocket",
+        "ping",
+        "other"
+      ]
+    }
+  }
+]

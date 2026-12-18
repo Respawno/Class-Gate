@@ -1,0 +1,54 @@
+/*
+ * Class Gate — styles injected into Google Slides.
+ * Elements are tagged by content.js; nothing here matches
+ * Google's own markup, so normal editing is unaffected.
+ */
+
+/* Layer 1: the "Insert > Video" menu item, once tagged. */
+.cg-blocked {
+  display: none !important;
+}
+
+/* Layer 3: killed video players (tagged right before removal). */
+.cg-killed {
+  display: none !important;
+}
+
+/* Notice toast shown when something is blocked. */
+.cg-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 56px;
+  transform: translate(-50%, 12px);
+  background: #202124;
+  color: #e8eaed;
+  font: 500 13px/1.35 "Google Sans", Roboto, Arial, sans-serif;
+  padding: 10px 18px;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+  z-index: 2147483646;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.cg-toast-show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* Last-resort cover for a dialog that refuses to close. */
+.cg-inert-overlay {
+  position: fixed;
+  z-index: 2147483645;
+  background: #202124;
+  color: #e8eaed;
+  font: 500 14px/1.4 "Google Sans", Roboto, Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  border-radius: 10px;
+  cursor: default;
+}

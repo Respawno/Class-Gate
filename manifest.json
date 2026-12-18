@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Class Gate — Slides Video Blocker",
+  "short_name": "Class Gate",
+  "version": "1.0.0",
+  "description": "Blocks inserting and playing videos in Google Slides (YouTube and Drive) on managed school Chromebooks.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://docs.google.com/presentation/*"],
+      "js": ["content.js"],
+      "css": ["block.css"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "slides_video_block",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "permissions": ["declarativeNetRequest"],
+  "minimum_chrome_version": "101"
+}

@@ -1,0 +1,5 @@
+.DS_Store
+_metadata/
+*.zip
+.env
+node_modules/
